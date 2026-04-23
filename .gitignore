@@ -1,0 +1,10 @@
+venv/
+venv_test/
+__pycache__/
+*.pyc
+*.pkl
+*.h5
+*.weights.h5
+checkpoints/
+checkpoints_max/
+.DS_Store
